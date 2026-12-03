@@ -1,0 +1,305 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.nav{
+    height: auto;
+    background-color: navy;
+    padding: 20px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 30px;
+    text-shadow: 2px 5px 5px gold;
+}
+.nav a{
+    text-decoration: none;
+    color: gold;
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid black;
+    border-radius: 15px;
+    display: inline-block;
+    transition: 1s;
+}
+.hero{
+    height: auto;
+    background-color: black;
+    color: gold;
+    padding: 20px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 25px;
+}
+.hero h1{
+    text-shadow: 2px 5px 5px gold;
+}
+.hero p{
+    text-shadow: 2px 5px 5px gold;
+}
+.hero img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.hero button{
+    background-color: gold;
+    color: white;
+    padding: 20px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 1s;
+}
+.about-us{
+    height: auto;
+    background-color: navy;
+    color: gold;
+    padding: 20px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 30px;
+}
+.about-us h2{
+    text-shadow: 2px 5px 5px gold;
+}
+.about-us p{
+    text-shadow: 2px 5px 5px gold;
+}
+.about-us img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.about-us button{
+    background-color: gold;
+    color: white;
+    padding: 20px;
+    cursor: pointer;
+    transition: 1s;
+    font-size: 20px;
+}
+.luxury-rooms{
+    height: auto;
+    background-color: black;
+    color: gold;
+    padding: 20px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 40px;
+}
+.luxury-rooms h3{
+    text-shadow: 2px 5px 5px gold;
+}
+.luxury-rooms p{
+    text-shadow: 2px 5px 5px gold;
+}
+.luxury-container{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: brown;
+    gap: 20px;
+    
+}
+.luxury-box{
+    width: 23%;
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-weight: 700;
+    border: 2px solid red;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 1s;
+    font-size: 25px;
+    text-shadow: 2px 5px 5px white;
+}
+.luxury-box img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.luxury-box button{
+    background-color: gold;
+    color: white;
+    padding: 20px;
+    cursor: pointer;
+    transition: 1s;
+    font-size: 20px;
+}
+.facilities{
+    height: auto;
+    background-color: navy;
+    color: gold;
+    padding: 20px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 40px;
+}
+.facilities h4{
+    text-shadow: 2px 5px 5px gold;
+}
+.facilities p{
+    text-shadow: 2px 5px 5px gold;
+}
+.facilities-container{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: brown;
+    gap: 20px;
+    
+}
+.facilities-box{
+    width: 23%;
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-weight: 700;
+    border: 2px solid red;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 1s;
+    font-size: 25px;
+    text-shadow: 2px 5px 5px white;
+}
+.facilities-box img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.special{
+    height: auto;
+    background-color: gray;
+    color: gold;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 40px;
+}
+.special h5{
+    text-shadow: 2px 5px 5px gold;
+}
+.special p{
+    text-shadow: 2px 5px 5px gold;
+}
+.special img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.special button{
+    background-color: gold;
+    color: white;
+    padding: 20px;
+    cursor: pointer;
+    transition: 1s;
+    font-size: 25px;
+}
+.gallery{
+    height: auto;
+    background-color: navy;
+    color: gold;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 40px;
+    
+}
+.gallery h6{
+    text-shadow: 2px 5px 5px gold;
+}
+.gallery p{
+    text-shadow: 2px 5px 5px gold;
+}
+.gallery-container{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: brown;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.gallery-box{
+    width: 30%;
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-weight: 700;
+    border: 2px solid red;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 1s;
+    font-size: 25px;
+    text-shadow: 2px 5px 5px white;
+}
+.gallery-box img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.contact-us{
+    height: auto;
+    background-color: darkgray;
+    color: gold;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 40px;
+}
+.contact-us h2{
+    text-shadow: 2px 5px 5px gold;
+}
+.contact-us p{
+    text-shadow: 3px 5px 5px gold;
+}
+.footer{
+    height: auto;
+    background-color: black;
+    color: gold;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 40px;
+}
+.footer p{
+    text-shadow: 3px 5px 5px gold;
+}
+
+
+
+.nav a:hover{
+    background-color: gray;
+    transform: scale(1.05);
+}
+.hero button:hover{
+    background-color: green;
+    transform: scale(1.05);
+}
+.about-us button:hover{
+    background-color: green;
+    transform: scale(1.05);
+}
+.luxury-box button:hover{
+    background-color: green;
+    transform: scale(1.05);
+}
+.special button:hover{
+    background-color: green;
+    transform: scale(1.05);
+}
+.facilities-box:hover{
+    background-color: lightcoral;
+    transform: scale(1.05);
+}
+.luxury-box:hover{
+    background-color: lightcoral;
+    transform: scale(1.05);
+}
+.gallery-box:hover{
+    background-color: lightcoral;
+    transform: scale(1.05);
+}
